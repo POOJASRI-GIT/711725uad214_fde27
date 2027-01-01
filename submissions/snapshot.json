@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-01T14:43:53Z",
+  "generated_at": "2027-01-01T14:47:02Z",
   "installation_id": "60b2dbb5-afeb-454b-aed8-1bfa543ac573",
   "integrity_flags": [],
-  "log_head_hash": "14db94b563e3c8551498da13fb2f3ebee9b0b8ae68e9622c4434482d5a7f0fdf",
-  "log_head_seq": 74,
-  "previous_commit": "ebb3b92dc923a3b5f3f602969a4ba0112e6ea62d",
-  "previous_snapshot_hash": "73a6cc36a5cf03d46eac03d8c7ff2d46ca9eeddcb1b8094d4752f1df2aff552a",
+  "log_head_hash": "507c12d299cb22ba1467df25cf41b498c4df143494bc20c76a385cb9701c5034",
+  "log_head_seq": 75,
+  "previous_commit": "f24a45f7064057799c4be25c8a45a8556bd755b8",
+  "previous_snapshot_hash": "cbba492001628f4081eb40096dc44cd307fdde37b7bd0cad6a14f7ae5096699c",
   "sealed_count": 4,
   "sealed_head_sha256": "cd25fad9a2fb4f9731d246f6dc8d79cf57ab7c73aa4edeee46d7346ec35b4611",
-  "snapshot_id": "65712605-17db-47e9-af6b-a100185a14a3",
+  "snapshot_id": "157fc4c9-5631-4af2-9818-d4c93c4cf2d6",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -575,12 +575,15 @@
           },
           {
             "activity_id": "d4-why-function",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d04-functions"
@@ -3062,7 +3065,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 194
+    "xp_total": 200
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
