@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-02T14:03:14Z",
+  "generated_at": "2027-01-02T14:08:36Z",
   "installation_id": "60b2dbb5-afeb-454b-aed8-1bfa543ac573",
   "integrity_flags": [],
-  "log_head_hash": "9e2fc04dd210f2cad7780a630b24e57d34e97ccdd9fb08f31663afba68020ce0",
-  "log_head_seq": 106,
-  "previous_commit": "591b605e9a6f2f6a47675d92bf1477b042cf3e11",
-  "previous_snapshot_hash": "bd87d44767f55984268ae4d1a64651d780e38d4c9597256a1fa86b53e3695ebe",
+  "log_head_hash": "a024588bb0450521e26dfcc94b05e78da8ea2e02e7304f285da40d746fdf2e51",
+  "log_head_seq": 107,
+  "previous_commit": "924cdfe743438b2a741d3b7c26a6510e1da51c87",
+  "previous_snapshot_hash": "30e1133b3ec3eed42ec2bc5a35135edb4de98c3f0429ad61d7cb8c0e8d1fe44b",
   "sealed_count": 6,
   "sealed_head_sha256": "590299feba18e37553d989fda6a05a4e0ad6bd428fcb8865485c5a2a2ba3131f",
-  "snapshot_id": "ac9517a5-5306-4fc7-af8f-6719d377e91b",
+  "snapshot_id": "6ce362b5-cc10-40d0-b297-709dadc4df4d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -670,9 +670,12 @@
           },
           {
             "activity_id": "d5-longest-wait",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d5-q-average",
@@ -729,7 +732,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d05-lists-and-git"
@@ -3101,7 +3104,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 281
+    "xp_total": 288
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3127,6 +3130,7 @@
     "work/d04-functions/d4-fix-early-return.py.age",
     "work/d04-functions/d4-fix-none.py.age",
     "work/d04-functions/d4-priority-function.py.age",
-    "work/d04-functions/d4-shift-summary.py.age"
+    "work/d04-functions/d4-shift-summary.py.age",
+    "work/d05-lists-and-git/d5-longest-wait.py.age"
   ]
 }
